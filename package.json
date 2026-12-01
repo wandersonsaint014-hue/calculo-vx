@@ -15,7 +15,7 @@
     "prebuild": "node scripts/icons.mjs"
   },
   "dependencies": {
-    "mathjs": "15.2.0",
+    "mathjs": "15.3.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "workbox-window": "7.4.1"
